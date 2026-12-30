@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>empty-cells Property</title>
+        <style>
+            body {
+                text-align: center;
+                text-transform: capitalize;
+            }
+            p {
+                color: orangered;
+            }
+            div, td {
+                padding: 5px;
+                margin: 5px;
+            }
+            table.ex1 {
+                empty-cells: hide;
+            }
+            table.ex2 {
+                empty-cells: show;
+            }
+        </style>
+    </head>
+    <body>
+        <p>
+            <b>
+                The empty-cells Property :-
+                Display no borders on empty cells in a table: 
+            </b>
+        </p>
+        <hr>
+        <div>
+            <p>empty-cells: hide</p>
+            <table class="ex1" border="1" length="200" width="200" align="center">
+                <tr>
+                    <td>ravi</td>
+                    <td>anand</td>
+                </tr>
+                <tr>
+                    <td>raja</td>
+                    <td></td>
+                </tr>
+            </table>
+            <p>empty-cells: show (default)</p>
+            <table class="ex2" border="1" length="200" width="200" align="center">
+                <tr>
+                    <td>ravi</td>
+                    <td>anand</td>
+                </tr>
+                <tr>
+                    <td>raja</td>
+                    <td></td>
+                </tr>
+            </table>
+        </div>
+    </body>
+</html>
